@@ -1,12 +1,12 @@
 ###########
 # site.title
 
-title: _vyaien8_
-description: a personal blog
-# baseurl: "/jekyllBear" # the subpath of your site, e.g. /blog/
-url: "https://github.com/vyaien8" # the base hostname & protocol for your site
-# host: 0.0.0.0
+title: vyaien8
+description: _vyaien8_'s personal blog
+url: "https://vyaien8.github.io" # the base hostname & protocol for your site
 
+# theme: jekyll-bear-theme
+remote_theme: knhash/jekyllBear
 
 #########################
 # more settings
@@ -46,8 +46,8 @@ defaults:
 
 # baseurl: ""
 permalink: /blog/:slug
-timezone: America/New_York
-future: false
+timezone: Asia/Ho_Chi_Minh
+future: true
 
 exclude:
 - README.md
@@ -57,12 +57,3 @@ exclude: [vendor]
 
 Blog: /blog
 Life: /life
-
-# Add general links to site pages here
-links:
-  # Resume: /assets/resume.pdf
-  
-
-# Add links for more focus here
-special_links:
-  # "Search": https://duckduckgo.com
