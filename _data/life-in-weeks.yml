@@ -1,0 +1,14 @@
+'2023-12-21': 
+  - name: "VCI TI"
+    desc: "I joined VCI as Threat Intelligence Analyst."
+    category: "self"
+
+'2025-08-10':
+  - name: "Graduation"
+    desc: "I graduated from FPT university."
+    category: "self"
+
+'2025-10-23':
+  - name: "SAS Speaker"
+    desc: "I spoke at the SAS conference."
+    category: "self"
